@@ -1,0 +1,17 @@
+{
+  "name": "gamify-mail",
+  "version": "1.0.0",
+  "description": "AI-powered Gmail client for Gamify",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "postinstall": "cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && node database/seed.js",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
