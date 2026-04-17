@@ -3,7 +3,8 @@ dist/
 build/
 .env
 *.db
+*.db-shm
+*.db-wal
 *.sqlite
-database/*.db
 .DS_Store
 *.log
