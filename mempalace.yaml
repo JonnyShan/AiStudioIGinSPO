@@ -1,0 +1,15 @@
+wing: aistudioiginspo
+rooms:
+- name: frontend
+  description: Files from client/
+  keywords:
+  - frontend
+  - client
+- name: backend
+  description: Files from database/
+  keywords:
+  - backend
+  - database
+- name: general
+  description: Files that don't fit other rooms
+  keywords: []
